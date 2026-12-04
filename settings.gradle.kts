@@ -56,7 +56,7 @@ dependencyResolutionManagement {
             version("publishdata", "2.3.0")
             version("shadow", "9.6.1")
             version("cloud.core", "2.1.0")
-            version("cloud.paper", "2.0.0")
+            version("cloud.paper", "2.0.1")
 
             version("paper", "26.3.build.272-stable")
 
