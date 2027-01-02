@@ -58,7 +58,7 @@ dependencyResolutionManagement {
             version("cloud.core", "2.1.0")
             version("cloud.paper", "2.0.0")
 
-            version("paper", "26.3.build.272-stable")
+            version("paper", "26.3.build.280-stable")
 
             library("paper", "io.papermc.paper", "paper-api").versionRef("paper")
             library("cloud.core", "org.incendo", "cloud-core").versionRef("cloud.core")
